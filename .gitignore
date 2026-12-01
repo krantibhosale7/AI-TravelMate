@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Private files
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local trip data and backups
+trip_history.json
+app_backup.py/
+
+# System files
+.DS_Store
+Thumbs.db
