@@ -1,2 +1,6 @@
 streamlit
 reportlab
+fastapi
+uvicorn
+supabase
+python-dotenv
